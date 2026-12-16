@@ -1,0 +1,4 @@
+account_id = "123456789"
+region = "eu-west-2"
+trusted_username = "username"
+alert_email = "alerts@example.com"
